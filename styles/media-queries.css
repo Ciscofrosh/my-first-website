@@ -39,7 +39,7 @@
         height: 100%;
     }
 
-    .features-section > .column-wrapper {
+    .features-section > .columns-wrapper {
         width: 100%;
         flex-direction: column;
     }
